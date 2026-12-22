@@ -28,7 +28,7 @@
     "vite-plugin-svgr": "5.2.0"
   },
   "devDependencies": {
-    "@msw/data": "1.1.9",
+    "@msw/data": "1.1.10",
     "@navikt/aksel-stylelint": "8.24.0",
     "@testing-library/react": "16.3.3",
     "@types/react": "19.3.3",
@@ -36,15 +36,15 @@
     "@vitejs/plugin-react": "6.3.1",
     "graphql": "17.1.0",
     "husky": "9.1.7",
-    "jsdom": "31.2.0",
+    "jsdom": "31.3.0",
     "lint-staged": "17.7.0",
-    "msw": "3.0.10",
-    "oxlint": "1.97.0",
-    "oxlint-tsgolint": "7.0.2009",
-    "prettier": "3.10.2",
+    "msw": "3.0.11",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "prettier": "3.10.3",
     "stylelint": "18.2.0",
     "typescript": "6.0.3",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   },
   "lint-staged": {
